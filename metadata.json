@@ -1,0 +1,7 @@
+{
+  "name": "PDF & Photo Studio",
+  "description": "All-in-one PDF and Image suite: PDF Text Editor, Image Compressor, PDF to JPG, JPG to PDF, Merge & Split PDF, PDF Compressor, and Passport Photo Creator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
